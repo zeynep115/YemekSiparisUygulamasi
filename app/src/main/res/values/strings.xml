@@ -1,0 +1,22 @@
+<resources>
+
+    <string name="app_name">Menü Seçimi</string>
+
+    <!-- İçecek Spinner -->
+    <string-array name="icecekler">
+        <item>Kola</item>
+        <item>Fanta</item>
+        <item>Ice Tea Şeftali</item>
+        <item>Ice Tea Limon</item>
+        <item>Ayran</item>
+        <item>Gazoz</item>
+    </string-array>
+
+    <!-- Patates Spinner -->
+    <string-array name="patatesler">
+        <item>Parmak Patates</item>
+        <item>Kıvrımlı Patates</item>
+        <item>Elma Dilimi Patates</item>
+    </string-array>
+
+</resources>
